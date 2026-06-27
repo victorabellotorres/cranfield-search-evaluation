@@ -1,0 +1,8 @@
+scikit-learn
+sentence-transformers
+mlflow
+numpy
+pandas
+rank-bm25
+seaborn
+
